@@ -15,7 +15,7 @@ Projeto acadêmico da disciplina **Análise e Projeto de Sistemas II**, desenvol
 | | |
 | :--- | :--- |
 | **Aplicação** | <https://clinicavidapet.vercel.app> (acesso com usuário cadastrado) |
-| **Front-end** | [Bifaniii/Octopus-front](https://github.com/Bifaniii/Octopus-front) |
+| **Front-end** | [douglasrochass/Octopus-front](https://github.com/douglasrochass/Octopus-front) |
 | **Back-end** | este repositório: 7 microsserviços, um por branch |
 
 ## Arquitetura
@@ -48,13 +48,13 @@ para manter a leitura).
 
 | Serviço | Responsabilidade | Porta | Código |
 | :--- | :--- | :--- | :--- |
-| **Usuário** | Login e token JWT, recuperação de senha, perfis, tutores, animais e envio de e-mail ao tutor | 8080 | [`main`](https://github.com/Bifaniii/Octopus/tree/main/octopus-msusuario) |
-| **Baias** | Cadastro de baias, tipo, capacidade e limite de 12 ativas | 8081 | [`feature/cadastro-baia`](https://github.com/Bifaniii/Octopus/tree/feature/cadastro-baia/ms-cadastro-baias) |
-| **Medicação** | Medicamentos, esquema contínuo ou sintomático, interações proibidas e estoque em doses | 8082 | [`feature/register_medications`](https://github.com/Bifaniii/Octopus/tree/feature/register_medications/octopus-msmedications) |
-| **Internação** | Admissão, ciclo de vida do animal internado, alta e liberação da baia | 8083 | [`feature/internacao`](https://github.com/Bifaniii/Octopus/tree/feature/internacao/ms-internacao) |
-| **Prescrição** | Prescrições, geração dos horários, item "se necessário" e bloqueio de interações | 8084 | [`feature/prescricao`](https://github.com/Bifaniii/Octopus/tree/feature/prescricao/octopus-msprescricao) |
-| **Doses** | Painel de doses, janela de aplicação, dose perdida e reaplicação | 8085 | [`feature/doses`](https://github.com/Bifaniii/Octopus/tree/feature/doses/octopus-msdoses) |
-| **Relatórios** | Relatórios em PDF e XLSX, PDF da prescrição e resumo de alta; não tem banco de dados | 8086 | [`feature/relatorios`](https://github.com/Bifaniii/Octopus/tree/feature/relatorios/octopus-msrelatorios) |
+| **Usuário** | Login e token JWT, recuperação de senha, perfis, tutores, animais e envio de e-mail ao tutor | 8080 | [`main`](https://github.com/douglasrochass/Octopus/tree/main/octopus-msusuario) |
+| **Baias** | Cadastro de baias, tipo, capacidade e limite de 12 ativas | 8081 | [`feature/cadastro-baia`](https://github.com/douglasrochass/tree/feature/cadastro-baia/ms-cadastro-baias) |
+| **Medicação** | Medicamentos, esquema contínuo ou sintomático, interações proibidas e estoque em doses | 8082 | [`feature/register_medications`](https://github.com/douglasrochass/Octopus/tree/feature/register_medications/octopus-msmedications) |
+| **Internação** | Admissão, ciclo de vida do animal internado, alta e liberação da baia | 8083 | [`feature/internacao`](https://github.com/douglasrochass/Octopus/tree/feature/internacao/ms-internacao) |
+| **Prescrição** | Prescrições, geração dos horários, item "se necessário" e bloqueio de interações | 8084 | [`feature/prescricao`](https://github.com/douglasrochass/Octopus/tree/feature/prescricao/octopus-msprescricao) |
+| **Doses** | Painel de doses, janela de aplicação, dose perdida e reaplicação | 8085 | [`feature/doses`](https://github.com/douglasrochass/Octopus/tree/feature/doses/octopus-msdoses) |
+| **Relatórios** | Relatórios em PDF e XLSX, PDF da prescrição e resumo de alta; não tem banco de dados | 8086 | [`feature/relatorios`](https://github.com/douglasrochass/Octopus/tree/feature/relatorios/octopus-msrelatorios) |
 
 ### Como os serviços se comunicam
 
